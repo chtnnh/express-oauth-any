@@ -9,9 +9,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "^1.6.8",
-    "express-session": "^1.17.1",
-    "googleapis": "^72.0.0",
+    "axios": "^1.16.0",
+    "express-session": "^1.19.0",
+    "googleapis": "^173.0.0",
     "login-with-twitter": "^1.2.4",
     "node-fetch": "^2.6.1"
   },
